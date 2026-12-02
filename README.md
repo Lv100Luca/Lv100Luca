@@ -19,15 +19,15 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Lv100Luca/remotes-releases"><img src="assets/remotes-shot.png" alt="Remotes"></a>
       <h3><img src="assets/remotes.svg" width="22" height="22" alt=""> Remotes</h3>
+      <p><a href="https://github.com/Lv100Luca/remotes-releases"><img src="assets/remotes-shot.png" alt="Remotes"></a></p>
       One app to access all your servers and devices using VNc, RDP and SSH as well as SQL. Integrates with 1Password for credentials and offers a bunch of QoL features to help me in everyday use.
       <br><br>
       <a href="https://github.com/Lv100Luca/remotes-releases/releases"><b>builds</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://getkairo.app"><img src="assets/kairo-og.png" alt="Kairo"></a>
       <h3>Kairo</h3>
+      <p><a href="https://getkairo.app"><img src="assets/kairo-og.png" alt="Kairo"></a></p>
       Gameplay recorder for PC games. capture full session or highlights automatically and share it with friends. (my favorite child)
       <br><br>
       <a href="https://getkairo.app"><b>getkairo.app</b></a>
@@ -37,8 +37,8 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://teiostep.net"><img src="assets/teiostep-grid.png" alt="TeioStep"></a>
       <h3><img src="assets/teiostep.png" width="22" height="22" alt=""> TeioStep</h3>
+      <p><a href="https://teiostep.net"><img src="assets/teiostep-grid.png" alt="TeioStep"></a></p>
       Wiki and Toolkit for Umamusume. Packed with baic info as well as a bunch of higher level tools i had a lot of fun adding.
       Deck Builder, CM Planner (curated by our Club).
       <br><br>
@@ -53,8 +53,8 @@
       The lazy way i setup game server on my ... well server. Only for MC and ASE for now. (neglected child)
     </td>
         <td width="50%" valign="top">
-      <a href="https://wildsbuilds.com"><img src="assets/wildsbuilds-og.png" alt="Wilds Builds"></a>
       <h3>Wilds Builds</h3>
+      <p><a href="https://wildsbuilds.com"><img src="assets/wildsbuilds-og.png" alt="Wilds Builds"></a></p>
       Build optimizer for MH Wilds. Optimizes your load out based on your assumptions and available gear. Very useful for GS or LS users (me), bu dont get me started on ChB or G Lance
       <br><br>
       <a href="https://wildsbuilds.com"><b>wildsbuilds.com</b></a>
