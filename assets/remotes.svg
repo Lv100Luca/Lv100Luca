@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Same icon as tools/make-icon.py renders for the app. -->
+  <rect x="1.375" y="1.375" width="29.25" height="29.25" rx="6.625" fill="#221438" stroke="#3d3359" stroke-width="0.75"/>
+  <rect x="6" y="7" width="13" height="9" rx="0.8" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+  <rect x="13.1" y="13.1" width="12.8" height="8.8" rx="0.7" fill="#221438" stroke="#c4b5fd" stroke-width="2.2"/>
+  <line x1="17.1" y1="26.5" x2="21.9" y2="26.5" stroke="#c4b5fd" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
