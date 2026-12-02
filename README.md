@@ -37,6 +37,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://teiostep.net"><img src="assets/teiostep-grid.png" alt="TeioStep"></a>
       <h3><img src="assets/teiostep.png" width="22" height="22" alt=""> TeioStep</h3>
       Wiki and Toolkit for Umamusume. Packed with baic info as well as a bunch of higher level tools i had a lot of fun adding.
       Deck Builder, CM Planner (curated by our Club).
