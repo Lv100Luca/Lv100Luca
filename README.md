@@ -20,10 +20,10 @@
   <tr>
     <td width="50%" valign="top">
       <h3><img src="assets/remotes.svg" width="22" height="22" alt=""> Remotes</h3>
-      <p><a href="https://github.com/Lv100Luca/remotes-releases"><img src="assets/remotes-shot.png" alt="Remotes"></a></p>
+      <p><a href="https://releases.ldilabs.dev/remotes/"><img src="assets/remotes-shot.png" alt="Remotes"></a></p>
       One app to access all your servers and devices using VNc, RDP and SSH as well as SQL. Integrates with 1Password for credentials and offers a bunch of QoL features to help me in everyday use.
       <br><br>
-      <a href="https://github.com/Lv100Luca/remotes-releases/releases"><b>builds</b></a>
+      <a href="https://releases.ldilabs.dev/remotes/"><b>download</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>Kairo</h3>
@@ -31,8 +31,6 @@
       Gameplay recorder for PC games. capture full session or highlights automatically and share it with friends. (my favorite child)
       <br><br>
       <a href="https://getkairo.app"><b>getkairo.app</b></a>
-      &nbsp;|&nbsp;
-      <a href="https://github.com/Lv100Luca/kairo-releases/releases">builds</a>
     </td>
   </tr>
   <tr>
@@ -43,14 +41,6 @@
       Deck Builder, CM Planner (curated by our Club).
       <br><br>
       <a href="https://teiostep.net"><b>teiostep.net</b></a>
-      <hr>
-      <h3>Dictate</h3>
-      Self hosted dictation software i use on a daily basis. Allows client and server side processing. Fast and accurate. (my most useful child)
-      <br><br>
-      <a href="https://github.com/Lv100Luca/dictate-releases/releases"><b>builds</b></a>
-      <hr>
-      <h3><img src="assets/server-manager.svg" width="22" height="22" alt=""> Server manager</h3>
-      The lazy way i setup game server on my ... well server. Only for MC and ASE for now. (neglected child)
     </td>
         <td width="50%" valign="top">
       <h3>Wilds Builds</h3>
@@ -60,6 +50,31 @@
       <a href="https://wildsbuilds.com"><b>wildsbuilds.com</b></a>
       &nbsp;|&nbsp;
       <a href="https://github.com/Lv100Luca/mh-optimizer">source</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><img src="assets/dictate.png" width="22" height="22" alt=""> Dictate</h3>
+      <p>
+        <a href="https://releases.ldilabs.dev/dictate/"><img src="assets/dictate-shot.png" width="49%" alt="Dictate history with past dictations"></a>
+        <a href="https://releases.ldilabs.dev/dictate/"><img src="assets/dictate-overlay.png" width="49%" alt="Dictate overlay: live text while talking, then the result with unsure words marked"></a>
+      </p>
+      Self hosted dictation software i use on a daily basis. Fast and accurate. (my most useful child)
+      <ul>
+        <li>Hold Right Ctrl, talk, let go. The text lands in whatever app you are in, about 0.3 s later on my server. Double tap for hands-free.</li>
+        <li>Runs Whisper on your own server, or on the same Windows PC if it has an NVIDIA card. No cloud.</li>
+        <li>Marks the words it was unsure about. Click one to fix it.</li>
+        <li>Dictionaries for names and jargon it keeps getting wrong.</li>
+        <li>Keeps a searchable history. If the server is down it keeps the audio, so you can retry later.</li>
+        <li>Clients for Windows and macOS.</li>
+      </ul>
+      <a href="https://releases.ldilabs.dev/dictate/"><b>download</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><img src="assets/server-manager.svg" width="22" height="22" alt=""> Server manager</h3>
+      The lazy way i setup game server on my ... well server. Only for MC and ASE for now. (neglected child)
     </td>
   </tr>
 </table>
